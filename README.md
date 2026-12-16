@@ -1,7 +1,7 @@
 ### Hello, I'm Pol.  
 
 - Pol (/pawl/ or /pohl/) is not abbreviated. 
-- I love to talk about CAP theorem, Dwarf Fortress, and philosophy. 
+- I love to talk about the Dao De Jing, CAP theorem, Dwarf Fortress, and philosophy. 
 
 <!--
 **pol/pol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
