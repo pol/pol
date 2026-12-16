@@ -1,7 +1,6 @@
 ### Hello, I'm Pol.  
 
 - Pol (/pawl/ or /pohl/) is not abbreviated. 
-- I am currently working at Okta in Platform Engineering. Say hi: https://keybase.io/pol. 
 - I love to talk about CAP theorem, Dwarf Fortress, and philosophy. 
 
 <!--
